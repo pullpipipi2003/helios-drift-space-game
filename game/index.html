@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helios Drift: Deep-Sector Cartographer</title>
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #040711;
+      font-family: "Segoe UI", "Inter", system-ui, -apple-system, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #stage-wrap {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #040711;
+    }
+    #viewport {
+      width: 100%;
+      height: 100%;
+      max-width: 160vh;
+      max-height: 62.5vw;
+      aspect-ratio: 16 / 10;
+      display: block;
+      cursor: crosshair;
+      background: #050915;
+    }
+  </style>
+</head>
+<body>
+  <div id="stage-wrap">
+    <canvas id="viewport" width="1280" height="800" aria-label="Helios Drift Space Exploration Canvas"></canvas>
+  </div>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
